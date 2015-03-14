@@ -14,6 +14,7 @@
 
 ###We Always Need
   * Donations (See section below)
+  * [Take the usage survey](https://www.surveymonkey.com/s/JS5826F) to help prioritize features/improvements
   * Star us on the [homepage](https://github.com/sjdirect/abot)
   * Spread the word on blogs/websites and tell others why Abot is great
   * Report bugs or suggest features on the [Github Issues page](https://github.com/sjdirect/abot/issues)
