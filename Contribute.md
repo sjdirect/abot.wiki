@@ -22,6 +22,6 @@
 
 ###Consider Making A Donation
 A donation of any amount would be greatly appreciated. <br />
-![Paypal Logo](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)(https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ) 
+[![Paypal Logo](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ) 
 
 Please reach out if you have other contribution ideas by emailing abotcrawler@gmail.com.
