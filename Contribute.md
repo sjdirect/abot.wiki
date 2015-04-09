@@ -2,7 +2,7 @@
   * Read how to build and run tests in the main documentation under "Working With The Source Code" section
   * Keep the changes behind existing interfaces (ie.. try not to break any contracts)
   * Submit pull requests to the master branch at http://github.com/sjdirect/abot/
-  * Be sure all tests in Abot.Test.Unit and Abot.Test.Ingtegration are passing without being commented out or hacked
+  *  Be sure all tests in Abot.Test.Unit and Abot.Test.Ingtegration are passing without being commented out or hacked
   *Be sure to write unit tests for any new code or changes
 
 ###We Currently Need
