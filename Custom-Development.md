@@ -10,5 +10,13 @@ Reasons to consider hiring me instead of doing it yourself...
 ###How it works
 
   1: A good faith donation of $150 to the Abot project is required before any serious correspondence/meetings/conversations/estimating. This lets me know you are serious about the contract opportunity. The *FULL AMOUNT* is credited toward any paid blocks of time described below. You can donate [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ).<br /><br />
-  2: Work is prepaid in 10 hr blocks. Most minor jobs are done within the 10 hr block but of course that is completely dependent on the complexity of the work/requirements. The per hour rate depends on the number of hours purchased, the complexity of the requirements and the final intellectual property or licencing agreement. <br /><br />
+  2: Work is prepaid in 10 hr blocks. The per hour rate depends on the number of hours purchased, the complexity of the requirements and the final intellectual property or licencing agreement. Standard rates below...<br /><br />
+
+Hours | Rate | Total | Savings
+------------ | ------------- | ------------- | -------------
+10 | $100/hr | $1000 | $0
+20 | $90/hr | $1800 | $200
+30 | $80/hr | $2400 | $600
+40+ | $70/hr | $2800 | $1200
+
   3: You will receive a specialized build of Abot that you would then plug into your system. This keeps your cost down by avoiding the need for me to learn the intricacies of your system. It also allows much faster debugging if any future bugs pop up since I can Isolate the crawling component from the rest of your system. <br /><br />
