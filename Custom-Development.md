@@ -17,6 +17,6 @@ Hours | Rate/hr | Total | Savings
 ------------ | ------------- | ------------- | -------------
 10 | $100 | $1000 | $0
 20 | $90 | $1800 | $200
-30+ | $80 | $2400 | $600
+30+ | $80 | $2400+ | $600+
 
   3: You will receive a specialized build of Abot that you would then plug into your system. This keeps your cost down by avoiding the need for me to learn the intricacies of your system. It also allows much faster debugging if any future bugs pop up since I can Isolate the crawling component from the rest of your system. <br /><br />
