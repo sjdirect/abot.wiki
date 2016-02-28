@@ -11,7 +11,7 @@ Reasons to consider hiring me instead of doing it yourself...
 ###How it works
 
   1: A good faith donation of $150 to the Abot project is required before any serious correspondence/meetings/conversations/estimating. This lets me know you are serious about the contract opportunity. The *FULL AMOUNT* is credited toward any paid blocks of time described below. You can donate [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ).<br /><br />
-  2: Work is prepaid in 10 hr blocks. The per hour rate depends on the number of hours purchased, the complexity of the requirements and the final intellectual property or licencing agreement. Standard rates below...<br /><br />
+  2: Work is prepaid in 10 hr blocks.<br /><br />
 
 Hours | Rate/hr | Total | Savings
 ------------ | ------------- | ------------- | -------------
