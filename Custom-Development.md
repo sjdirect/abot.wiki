@@ -6,7 +6,7 @@ Reasons to consider hiring me instead of doing it yourself...
   * I've spent years solving problems related to crawling and processing data from the web. 
   * All modifications/customization will be done in the "right places" and existing functionality of the product will not be broken or unexpectedly modified.
   * If there is no "right place" to add the modification, I have the luxury of adding custom hooks to the Abot library so future upgrades will be hassle free.
-  * Hiring a cheap contractor *WILL* lead to an inferior solution. It will also likely *COST MORE* bot in the short and long term.  
+  * Hiring a cheap contractor *WILL* lead to an inferior solution. It will also likely *COST YOU MORE* than if you hire me.  
 
 ###How it works
 
