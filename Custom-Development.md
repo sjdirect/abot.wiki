@@ -6,7 +6,6 @@ Reasons to consider hiring me instead of doing it yourself...
   * I've spent more than 5 years solving problems related to crawling and processing data from the web. 
   * All modifications/customization will be done in the "right places" and existing functionality of the product will not be broken or unexpectedly modified.
   * If there is no "right place" to add the modification, I have the luxury of adding custom hooks to the Abot library so future upgrades will be hassle free.
-  * Fair billing. I only bill for the time that I spend if it's COMPLETELY uninterrupted and dedicated to your project/solution.
 
 ###How it works
 
@@ -16,8 +15,8 @@ Reasons to consider hiring me instead of doing it yourself...
 Hours | Rate/hr | Total | Savings
 ------------ | ------------- | ------------- | -------------
 10 | $100 | $1000 | $0
-20 | $100 | $2000 | $0
-30 | $90 | $2400 | $600
-40+ | $80 | $2800 | $1200
+20 | $90 | $1800 | $200
+30 | $80 | $2400 | $600
+40+ | $70 | $2800 | $1200
 
   3: You will receive a specialized build of Abot that you would then plug into your system. This keeps your cost down by avoiding the need for me to learn the intricacies of your system. It also allows much faster debugging if any future bugs pop up since I can Isolate the crawling component from the rest of your system. <br /><br />
