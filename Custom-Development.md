@@ -4,9 +4,9 @@ Reasons to consider hiring me instead of doing it yourself...
 
   * I can customize/extend Abot faster than anyone else. No one knows this library better than I do.
   * I've spent years solving problems related to crawling and processing data from the web. 
-  * All modifications/customization will be done in the "right places" and existing functionality of the product will not be broken or unexpectedly modified.
+  * All modifications/customization will be done in the "right places" so existing functionality will not unexpectedly modified.
   * If there is no "right place" to add the modification, I have the luxury of adding custom hooks to the Abot library so future upgrades will be hassle free.
-  * Hiring a cheaper contractor *WILL* lead to an inferior solution. It *WILL* also cost you more both short and long term.  
+  * Hiring someone else *WILL* lead to an inferior solution. It *WILL* also cost you more both short and long term.  
 
 ###How it works
 
