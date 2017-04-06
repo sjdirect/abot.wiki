@@ -1,4 +1,4 @@
-###Custom Abot Consulting/Development
+### Custom Abot Consulting/Development
 
 Reasons to consider hiring me instead of doing it yourself...
 
@@ -8,7 +8,7 @@ Reasons to consider hiring me instead of doing it yourself...
   * If there is no "right place" to add the modification, I have the luxury of adding custom hooks to the Abot library so future upgrades will be hassle free.
   * Hiring someone else *WILL* lead to an inferior solution. It *WILL* also cost you more both short and long term.  
 
-###How it works
+### How it works
 
   1: A good faith donation of $150 to the Abot project is required before any serious correspondence/meetings/conversations/estimating. This lets me know you are serious about the contract opportunity. The *FULL AMOUNT* is credited toward any paid blocks of time described below. You can donate [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ).<br /><br />
   2: Development time can be purchased in 10 hr prepaid blocks.<br /><br />
