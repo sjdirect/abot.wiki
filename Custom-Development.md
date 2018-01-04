@@ -11,12 +11,12 @@ Reasons to consider hiring me instead of doing it yourself...
 ### How it works
 
   1: A good faith donation of $150 to the Abot project is required before any serious correspondence/meetings/conversations/estimating. This lets me know you are serious about the contract opportunity. The *FULL AMOUNT* is credited toward any paid blocks of time described below. You can donate [here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G6ZY6BZNBFVQJ).<br /><br />
-  2: Development time can be purchased in 10 hr prepaid blocks.<br /><br />
+  2: Development time can be purchased in prepaid blocks.<br /><br />
 
-Hours | Rate/hr | Total | Savings
+Days | Rate/day | Total | Savings
 ------------ | ------------- | ------------- | -------------
-10 | $100 | $1000 | $0
-20 | $90 | $1800 | $200
-30+ | $80 | $2400+ | $600+
+1 | $1,000 | $1,000 | $0
+5 | $900 | $4,500 | $500
+10+ | $800 | $8,000+ | $2000
 
   3: You will receive a specialized build of Abot that you would then plug into your system. This keeps your cost down by avoiding the need for me to learn the intricacies of your system. It also allows much faster debugging if any future bugs pop up since I can Isolate the crawling component from the rest of your system. <br /><br />
