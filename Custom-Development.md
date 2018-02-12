@@ -17,6 +17,6 @@ Days | Rate/day | Total | Savings
 ------------ | ------------- | ------------- | -------------
 1 | $1,000 | $1,000 | $0
 5 | $900 | $4,500 | $500
-10 | $850 | $8,500+ | $1500
+10 | $850 | $8,500 | $1500
 
   3: You will receive a specialized build of Abot that you would then plug into your system. This keeps your cost down by avoiding the need for me to learn the intricacies of your system. It also allows much faster debugging if any future bugs pop up since I can Isolate the crawling component from the rest of your system. <br /><br />
